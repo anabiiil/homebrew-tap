@@ -1,20 +1,20 @@
 # Homebrew formula template for Mullion.
-# The release workflow substitutes v2.7.0, 2.7.0, d8ad2dc0db52bc250fead88ebcf61dd5497163cff52b8ae898c7bf4bf513f0c2, 00f3ddc1961e258f854d7cb98f98e210c37152c83482b070f2c56b8608772fa9
+# The release workflow substitutes v2.8.0, 2.8.0, 7c84b68fb84f944a5d088cbaf61bfac0afbdf41f8fdbe77af2eb37c5636eef5b, 0e08e7134d091237f4357f3e7c8eaf705b2fc6a9f7de0d6c08c9e8bbb9b26291
 # and pushes the result to the anabiiil/homebrew-tap repository as
 # Formula/mullion.rb — do not edit the generated copy by hand.
 class Mullion < Formula
   desc "PHP version manager & local dev server (Caddy, MySQL, .test domains, HTTPS)"
   homepage "https://github.com/anabiiil/mullion"
-  version "2.7.0"
+  version "2.8.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/anabiiil/mullion/releases/download/v2.7.0/mullion-v2.7.0-darwin-arm64.tar.gz"
-      sha256 "d8ad2dc0db52bc250fead88ebcf61dd5497163cff52b8ae898c7bf4bf513f0c2"
+      url "https://github.com/anabiiil/mullion/releases/download/v2.8.0/mullion-v2.8.0-darwin-arm64.tar.gz"
+      sha256 "7c84b68fb84f944a5d088cbaf61bfac0afbdf41f8fdbe77af2eb37c5636eef5b"
     else
-      url "https://github.com/anabiiil/mullion/releases/download/v2.7.0/mullion-v2.7.0-darwin-amd64.tar.gz"
-      sha256 "00f3ddc1961e258f854d7cb98f98e210c37152c83482b070f2c56b8608772fa9"
+      url "https://github.com/anabiiil/mullion/releases/download/v2.8.0/mullion-v2.8.0-darwin-amd64.tar.gz"
+      sha256 "0e08e7134d091237f4357f3e7c8eaf705b2fc6a9f7de0d6c08c9e8bbb9b26291"
     end
   end
 
